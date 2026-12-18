@@ -4,6 +4,6 @@ Lockless data structures for Common Lisp
 
 |---------+----------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/luckless.git |
-| commit  | d6471ea                                      |
+| commit  | 0ab0aaf                                      |
 | systems | luckless                                     |
 |---------+----------------------------------------------| 
